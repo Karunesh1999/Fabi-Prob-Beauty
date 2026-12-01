@@ -32,10 +32,10 @@ export default {
       },
       borderRadius: {
         'none': '0px',
-        'sm': '4px',
-        'DEFAULT': '8px',
-        'md': '12px',
-        'lg': '16px',
+        'sm': '18px',
+        'DEFAULT': '24px',
+        'md': '28px',
+        'lg': '32px',
         'full': '9999px',
       },
       spacing: {
